@@ -1,3 +1,4 @@
 export const environment = {
-  production: true
+  production: true,
+  Prod_Base_Url : "https://fakestoreapi.com"
 };

@@ -1,0 +1,29 @@
+
+ <div class="mt-5">
+<div class="card prodCard">
+    <div class="card-header">
+        <h4 class="badge"
+        [ngClass]="{
+            'bg-success' : getProd.rating.rate >= 4,
+            'bg-warning' : getProd.rating.rate < 4 && getProd.rating.rate >= 3,
+            'bg-danger' : getProd.rating.rate < 3
+        }">{{getProd.rating.rate}}</h4>
+        <strong class="pl-4">{{getProd.category}}</strong>
+        <img [src]="getProd.image"  alt="" class="image-fluid mt-3">
+       
+    </div>
+    <div class="card-body">
+        <div class="descr">{{getProd.description}} </div>
+        <div class="">
+            <strong>{{getProd.price - (getProd.price * .15) | currency : '$'}}</strong>
+            <br>
+            <del>{{getProd.price | currency : '$'}}</del>
+        </div>
+    </div>
+    <div class="card-footer d-flex justify-content-between">
+        <button class="btn btn-primary">Edit</button>
+        <button class="btn btn-danger">Remove</button>
+        
+    </div>
+</div>
+ </div>

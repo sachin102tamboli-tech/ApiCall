@@ -1,0 +1,33 @@
+.prodCard{
+    overflow: hidden;
+    position: relative;
+    box-shadow: 0cap;
+
+    .card-header  img{
+        height: 300px;
+        width: 300px;
+        object-fit: contain;
+        border-radius: 8px;        
+        }
+    .card-body {
+            white-space:  nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+    }
+    }
+
+.prodCard .card-body {
+    .descr{
+        height : 40px;
+        overflow: hidden;
+        white-space: nowrap;
+        text-overflow: ellipsis;
+       }
+}
+
+.prodCard{
+transition: transform 0.2s ease-in;
+}
+.prodCard:hover{
+transform: scale(1.1);
+}
